@@ -161,15 +161,15 @@ cd ~
 git clone https://github.com/mariotlemes/non-3GPP-WiFi.git
 
 # Enable forwarding, stop ufw, install module gtp5g and add rule on iptables 
-cd ~/non-3GPP-WiFi
-sudo ./utils/fix_core.sh
+cd ~/my5G-non3GPP-access
+sudo ./sample/my5g_wifi_config/utils/fix_core.sh
  
 # Backup of the config folder
 cd ~/my5G-core
 mv -f config config.orig
 
 # Using sample1 folder for configuration
-cp -R sample/sample1/ config
+cp -R sample/my5g_wifi_config/ config
 
 # Backup of upf config
 mv -f src/upf/build/config/upfcfg.yaml src/upf/build/config/upfcfg.yaml.orig
@@ -188,18 +188,13 @@ go build -o bin/webconsole -x webconsole/server.go
 ./bin/webconsole &
 
 # Add the UE that will be used in the test
-~/my5G-core/sample/sample1/utils/add_test_ue.sh
+~/my5G-non3GPP-access/sample/my5g_wifi_config/utils/add_test_ue.sh
 ```
 #### Setting namespaces, interfaces and routes 
 ```bash
-# Backup env_manager.sh file
-cd ~/my5G-core/sample/sample1/utils
-mv env_manager.sh env_manager.sh-ori
-
-# Copy the env_manager.sh file from the repository
-sudo cp ~/non-3GPP-WiFi/utils/env_manager.sh ~/my5G-core/sample/sample1/utils/
 
 # Setup network interfaces and namespaces
+cd ~/my5G-non3GPP-access/sample/my5g_wifi_config/utils
 ./env_manager.sh up $(ip route | grep default | cut -d' ' -f5)
 ```
 
