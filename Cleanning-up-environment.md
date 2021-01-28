@@ -21,7 +21,7 @@ sudo killall hostapd
 sudo killall wpa_supplicant
 
 # Removing network interfaces and namespaces
-~/my5G-core/sample/sample1/utils/env_manager.sh down $(ip route | grep default | cut -d' ' -f5)
+~/my5G-non3GPP-access/sample/my5g_wifi_config/utils/env_manager.sh down $(ip route | grep default | cut -d' ' -f5)
 
 # Removing mac80211_hwsim
 sudo rmmod mac80211_hwsim
@@ -35,7 +35,5 @@ rm -rf config
 mv config.orig config
 rm src/upf/build/config/upfcfg.yaml
 mv src/upf/build/config/upfcfg.yaml.orig src/upf/build/config/upfcfg.yaml
-rm -f sample/sample1/utils/env_manager.sh
-mv -f sample/sample1/utils/env_manager.sh-ori sample/sample1/utils/env_manager.sh
 sed -i 's/ike_bind_addr=.*/ike_bind_addr=${ike_bind_addr:-"192.168.127.2"}/' src/ue/trigger_initial_registration.sh
 ```
