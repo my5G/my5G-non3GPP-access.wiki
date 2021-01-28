@@ -164,7 +164,7 @@ sudo ./sample/my5g_wifi_config/utils/fix_core.sh
 cd ~/my5G-core
 mv -f config config.orig
 
-# Using sample1 folder for configuration
+# Using my5g_wifi_config folder for configuration
 cp -R sample/my5g_wifi_config/ config
 
 # Backup of upf config
