@@ -156,10 +156,6 @@ The connection between AP and N3IWF will be made by veth (virtual ethernet) and 
 #### Setting-up environment
 
 ```bash
-# Clone the repository
-cd ~
-git clone https://github.com/mariotlemes/non-3GPP-WiFi.git
-
 # Enable forwarding, stop ufw, install module gtp5g and add rule on iptables 
 cd ~/my5G-non3GPP-access
 sudo ./sample/my5g_wifi_config/utils/fix_core.sh
