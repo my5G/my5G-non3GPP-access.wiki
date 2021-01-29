@@ -1,6 +1,6 @@
 #### Welcome to the non3GPP-access wiki!
 
-1. Installation: 
+- Installation: 
 
     * [From source](https://github.com/my5G/my5G-non3GPP-access/wiki/Install-from-source)
 
