@@ -184,13 +184,14 @@ go build -o bin/webconsole -x webconsole/server.go
 ./bin/webconsole &
 
 # Add the UE that will be used in the test
-~/my5G-non3GPP-access/sample/my5g_wifi_config/utils/add_test_ue.sh
+~/my5G-core/src/ue/sample/my5g_wifi_config/utils/add_test_ue.sh
 ```
+
 #### Setting namespaces, interfaces and routes 
 ```bash
 
 # Setup network interfaces and namespaces
-cd ~/my5G-non3GPP-access/sample/my5g_wifi_config/utils
+cd ~/my5G-core/src/ue/sample/my5g_wifi_config/utils/
 ./env_manager.sh up $(ip route | grep default | cut -d' ' -f5)
 ```
 
