@@ -157,7 +157,7 @@ Virtual ethernet is the connection between AP and N3IWF. The ip addressing for t
 
 ```bash
 # Enable forwarding, stop ufw, install module gtp5g and add rule on iptables 
-cd ~/my5G-non3GPP-access
+cd ~/my5G-core/src/ue/
 sudo ./sample/my5g_wifi_config/utils/fix_core.sh
  
 # Backup of the config folder
