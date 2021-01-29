@@ -37,7 +37,7 @@ sudo ip netns exec UEns ip xfrm state
 
 ```bash
 # Starting monitoring tools for each interface at path between UE and UPF
-sudo ip netns exec UEns wireshark -kni ipsec0 & 
+sudo ip netns exec UEns wireshark -kni ipsec0 &  
 sudo ip netns exec UEns wireshark -kni gretun0 &
 sudo ip netns exec UEns wireshark -kni wlan1 &
 sudo ip netns exec APns wireshark -kni wlan0 &
