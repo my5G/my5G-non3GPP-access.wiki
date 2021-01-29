@@ -20,9 +20,9 @@ To view the FAR:
 sudo ip netns exec UPFns ~/libgtp5gnl/tools/gtp5g-tunnel list far
 ```
 
-The FAR ID is equal 2 means forward the packet. Other possible actions could be drop, duplicate or buffer.
-
 ![far](https://github.com/my5G/my5G-non3GPP-access/blob/master/sample/my5g_wifi_config/figs/far.png)
+
+The FAR ID is equal 2 means forward the packet. Other possible actions could be drop, duplicate or buffer.
 
 ### Check associations between UE and N3IWF
 
