@@ -12,6 +12,6 @@
     * [Expected result](https://github.com/my5G/my5G-non3GPP-access/wiki/Expected-result)
     * [Setting-up environment](https://github.com/my5G/my5G-non3GPP-access/wiki/Setting-up-environment)
     * [Discussion](https://github.com/my5G/my5G-non3GPP-access/wiki/Discussion)
-    * [Tests](https://github.com/my5G/my5G-non3GPP-access/wiki/Tests)
+    * [Checking](https://github.com/my5G/my5G-non3GPP-access/wiki/Checking)
     * [Cleanning-up environment](https://github.com/my5G/my5G-non3GPP-access/wiki/Cleanning-up-environment)
     * [Troubleshooting](https://github.com/my5G/my5G-non3GPP-access/wiki/Troubleshooting)
