@@ -165,7 +165,7 @@ cd ~/my5G-core
 mv -f config config.orig
 
 # Using my5g_wifi_config folder for configuration
-cp -R sample/my5g_wifi_config/ config
+cp -R src/ue/sample/my5g_wifi_config/ config
 
 # Backup of upf config
 mv -f src/upf/build/config/upfcfg.yaml src/upf/build/config/upfcfg.yaml.orig
