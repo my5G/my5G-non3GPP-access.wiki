@@ -36,4 +36,4 @@ In this tutorial, we used UE (User Equipment) instead of non3GPP-access. Therefo
 
 ### **Prerequisite**
 
-This guide assumes that you will run all 5GC elements on a single machine and that my5G-core and UE are already installed in ~/my5G-core and ~/my5G-core/src/ue, respectivaly.
+This guide assumes that you will run all 5GC elements on a single machine and that my5G-core and UE are already installed in ~/my5G-core and ~/my5G-core/src/ue, respectivaly. For installation procedure, please reference to [documentation](https://github.com/my5G/my5G-non3GPP-access/wiki/Install-from-source).
