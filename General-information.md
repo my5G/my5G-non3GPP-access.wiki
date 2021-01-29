@@ -1,15 +1,15 @@
 ### **Description**
 
-Non3GPP-WiFi use-case aims to demonstrate the untrusted non3GPP-access to the my5G-core using a IEEE 802.11 network (WiFi) as illustrated by the following image.
+Non3GPP-access wifi use-case aims to demonstrate the untrusted non3GPP-access to the my5G-core using a IEEE 802.11 network as illustrated by the following image.
 
 ![General architecture](https://github.com/my5G/my5G-non3GPP-access/blob/master/sample/my5g_wifi_config/figs/general-architecture.png)
 
 ### **Recommended environment**
 
-Non-3GPP-Wi-Fi use-case  has been tested against the following environment:
+Non3GPP-access wifi use-case has been tested against the following environment:
 
 - Software:
-    - OS: Ubuntu 18.04.
+    - OS Ubuntu 18.04.
     - kernel version 5.0.0-23-generic.
     - [my5G-core v3.0.4](https://github.com/my5G/my5G-core).
     - [non3GPP-access v0.0.1](https://github.com/my5G/my5G-non3GPP-access).
