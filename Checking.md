@@ -1,15 +1,26 @@
 ### Check creation of the rules in UPF
 
+You can also check the creation of the rules in UPF. The SMF component instructs the UPF to create rules for packet detection (PDR) and forwarding (FAR). 
+
 #### PDR
+
+To view the PDR:
+
 ```bash
 sudo ip netns exec UPFns ~/libgtp5gnl/tools/gtp5g-tunnel list pdr
 ```
 ![pdr](https://github.com/my5G/my5G-non3GPP-access/blob/master/sample/my5g_wifi_config/figs/pdr.png)
 
+Note that you can see PDI Info such as ip address of UE and the action in FAR ID. This informations are necessary to allow UPF to identify these packets. 
 #### FAR
+
+To view the FAR:
+
 ```bash
 sudo ip netns exec UPFns ~/libgtp5gnl/tools/gtp5g-tunnel list far
 ```
+
+The FAR ID is equal 2 means forward the packet. Other possible actions could be drop, duplicate or buffer.
 
 ![far](https://github.com/my5G/my5G-non3GPP-access/blob/master/sample/my5g_wifi_config/figs/far.png)
 
@@ -17,16 +28,18 @@ sudo ip netns exec UPFns ~/libgtp5gnl/tools/gtp5g-tunnel list far
 
 #### XFRM policy
 
+To view XFRM policy between UE and N3IWF:
+
 ```bash
-# To view XFRM policy
 sudo ip netns exec UEns ip xfrm policy 
 ```
 ![xfrm policy](https://github.com/my5G/my5G-non3GPP-access/blob/master/sample/my5g_wifi_config/figs/policy.png)
 
 #### XFRM state
 
+To view XFRM state between UE and N3IWF:
+
 ```bash
-# To view XFRM state
 sudo ip netns exec UEns ip xfrm state 
 ```
 ![xfrm state](https://github.com/my5G/my5G-non3GPP-access/blob/master/sample/my5g_wifi_config/figs/state.png)
