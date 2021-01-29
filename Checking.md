@@ -11,7 +11,7 @@ sudo ip netns exec UPFns ~/libgtp5gnl/tools/gtp5g-tunnel list pdr
 ```
 ![pdr](https://github.com/my5G/my5G-non3GPP-access/blob/master/sample/my5g_wifi_config/figs/pdr.png)
 
-Note that you can see PDI Info such as ip address of UE and the action in FAR ID. This informations are necessary to allow UPF to identify these packets. 
+Note that you can see PDI Info such as ip address of UE and the action in FAR ID. This informations are necessary to allow UPF to identify the packets. 
 #### FAR
 
 To view the FAR:
