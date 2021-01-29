@@ -149,7 +149,7 @@ The ip add address of the wlan1 interface must be 192.168.1.1/24.
 
 ### Y2 Interface - Conection between AP and N3IWF
 
-The connection between AP and N3IWF will be made by veth (virtual ethernet) and the AP will be able to able to route messages between UE and N3IWF. The ip addressing for the logical interface Y2 and the virtual interfaces are shown in the figure below:
+Virtual ethernet is the connection between AP and N3IWF. The ip addressing for the logical interface Y2 and the virtual interfaces are shown in the figure below:
 
 ![y2 interface](https://github.com/my5G/my5G-non3GPP-access/blob/master/sample/my5g_wifi_config/figs/interface-y2.png)
 
