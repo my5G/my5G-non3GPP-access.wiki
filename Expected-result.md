@@ -8,7 +8,7 @@ SBA-based 5G core software and an open-source implementation to provide untruste
 
 To facilitate the identification of the components, IP addressing, bridge or network interface used and the namespace, we summarized this information in the following table.
 
-<table>
+<table align=center>
     <thead>
         <tr>
             <th>Component</th>
