@@ -105,11 +105,11 @@ To facilitate the identification of the components, IP addressing, bridge or net
             <td align=center rowspan=3>default</td>
         </tr>
         <tr>
-            <td align=center>192.168.127.1</td>
+            <td align=center>192.168.127.1/24</td>
             <td align=center>veth2</td>
         </tr>
         <tr>
-            <td align=center>10.200.200.2</td>
+            <td align=center>10.200.200.2/24</td>
             <td align=center>veth0</td>
         </tr>
         <tr>
