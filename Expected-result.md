@@ -91,7 +91,7 @@ To facilitate the identification of the components, IP addressing, bridge or net
             <td align=center>veth1</td>
         </tr>
         <tr>
-            <td align=center>60.60.0.101</td>
+            <td align=center>60.60.0.101/24</td>
             <td align=center>lo</td>
         </tr>
         <tr>
