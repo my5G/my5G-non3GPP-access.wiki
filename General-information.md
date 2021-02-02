@@ -32,7 +32,7 @@ The listed kernel version is required for the UPF element.
 
 ### **Convention**
 
-non-3GPP-access uses User Equipment (UE) NAS signaling. Therefore, in this guide we'll use UE instead of non-3GPP-access. 
+non-3GPP-access uses User Equipment (UE) NAS signaling. Therefore, we'll use UE instead of non-3GPP-access. 
 
 ### **Prerequisite**
 
