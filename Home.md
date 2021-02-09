@@ -17,3 +17,5 @@
         * [Checking](https://github.com/my5G/my5G-non3GPP-access/wiki/Checking)
         * [Cleanning-up environment](https://github.com/my5G/my5G-non3GPP-access/wiki/Cleanning-up-environment)
         * [Troubleshooting](https://github.com/my5G/my5G-non3GPP-access/wiki/Troubleshooting)
+        * [How to cite](https://github.com/my5G/my5G-non3GPP-access/wiki/How-to-cite)
+
