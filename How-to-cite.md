@@ -1,4 +1,4 @@
-If you want to cite the non-3GPP access WiFi use-case, please use the following information:
+If you want to cite the non3GPP-access wifi use-case, please use the following information:
 
 ```
 @misc{non3GPP-access-wifi-use-case,
