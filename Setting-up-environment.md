@@ -40,12 +40,13 @@ In this tutorial, the bash pid is 3065 (in your case, it will be another number)
 
 ![bash pid](https://github.com/my5G/my5G-non3GPP-access/blob/master/sample/my5g_wifi_config/figs/bashpid.png)
 
-At the first terminal, type:
+In this scenario, phy0 corresponds a wlan0 and phy1 to wlan1. At the first terminal, type:
 
 ```bash
 # Run this command with your bash pid instead of 3065
 sudo iw phy phy0 set netns 3065 # you must have to change the bash pid (APns)
 ```
+
 
 In other terminal, type:
 ```bash
