@@ -1,6 +1,6 @@
 ### To create gtp5g module
 
-Sometimes, the gtp5g module failed as show in the figures below. Then, if you get this error:
+Sometimes, the gtp5g module failed as show in the figure below. Then, if you get this error:
 
 ![troubleshooting gtp5g](https://github.com/my5G/my5G-non3GPP-access/blob/master/sample/my5g_wifi_config/figs/tshoot-gtp5g.png)
 
