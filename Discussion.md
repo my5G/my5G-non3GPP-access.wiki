@@ -102,7 +102,7 @@ The PDU session establishment procedure involves the following steps:
 
 **9)** UE sends an IKE Create Child SA Response to N3IWF.
 
-**10)** N3IWF establishes additional IPsec Child SAs and forwards the PDU Session Establishment Accept message to the UE via the signalling IPsec SA. The N3IWF also sends a PDU Session Resource Setup Response to AMF including GTP-U Tunnel.
+**10)**  N3IWF sends a PDU Session Resource Setup Response to AMF including GTP-U Tunnel.
 
 The table below shows the messages exchanged between UE and 5G core to PDU session establishment.
 
