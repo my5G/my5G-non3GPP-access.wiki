@@ -22,13 +22,13 @@ The listed kernel version is required for the UPF element.
     - CPU: Intel i5 processor.
     - RAM: 4GB.
     - Hard drive: 30GB.
-    - NIC: Any 1Gbps Ethernet card supported in the Linux kernel.
+    - NIC: Any 1Gpbs nl80211 compatible wireless device, which supports the AP operating mode.
 
 - Recommended Hardware:
     - CPU: Intel i7 processor.
     - RAM: 8GB.
     - Hard drive: 160GB.
-    - NIC: Any 10Gbps Ethernet card supported in the Linux kernel.
+    - NIC: NIC: Any 10Gbps nl80211 compatible wireless device, which supports the AP operating mode
 
 ### **Convention**
 
