@@ -22,13 +22,13 @@ The listed kernel version is required for the UPF element.
     - CPU: Intel i5 processor.
     - RAM: 4GB.
     - Hard drive: 30GB.
-    - NIC: Any 1Gpbs nl80211 compatible wireless device, which supports the AP operating mode.
+    - NIC: Any 1Gpbs [nl80211](https://wireless.wiki.kernel.org/en/developers/Documentation/nl80211) compatible wireless device, which supports the AP operating mode.
 
 - Recommended Hardware:
     - CPU: Intel i7 processor.
     - RAM: 8GB.
     - Hard drive: 160GB.
-    - NIC: NIC: Any 10Gbps nl80211 compatible wireless device, which supports the AP operating mode
+    - NIC: NIC: Any 10Gbps [nl80211](https://wireless.wiki.kernel.org/en/developers/Documentation/nl80211) compatible wireless device, which supports the AP operating mode
 
 ### **Convention**
 
