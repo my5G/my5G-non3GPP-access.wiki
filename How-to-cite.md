@@ -1,4 +1,4 @@
-If you want to cite the non3GPP-access wifi use-case, please use the following information:
+If you want to cite the non3GPP-access Wi-Fi use-case, please use the following information:
 
 ```
 @unpublished{lemes-2021-non3gpp-wifi,
