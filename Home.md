@@ -1,12 +1,12 @@
 #### Welcome to the non3GPP-access wiki!
 
-- Installation: 
+1) Installation: 
 
     * [From source](https://github.com/my5G/my5G-non3GPP-access/wiki/Install-from-source)
 
-- [How to use](https://github.com/my5G/my5G-non3GPP-access/wiki/Usage)
+2) [How to use](https://github.com/my5G/my5G-non3GPP-access/wiki/Usage)
 
-- Use cases:
+3) Use cases:
 
     - For running [non3GPP-access](https://github.com/my5G/my5G-non3GPP-access) using an Wi-Fi connection, please check:
 
